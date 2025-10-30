@@ -1,0 +1,4 @@
+C:\Users\student\Desktop\map201\ruhin`s task\Restoran\Restoran\obj\Debug\net8.0\Restoran.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\map201\ruhin`s task\Restoran\Restoran\obj\Debug\net8.0\Restoran.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\map201\ruhin`s task\Restoran\Restoran\obj\Debug\net8.0\Restoran.AssemblyInfo.cs
+C:\Users\student\Desktop\map201\ruhin`s task\Restoran\Restoran\obj\Debug\net8.0\Restoran.csproj.CoreCompileInputs.cache
